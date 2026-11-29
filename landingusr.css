@@ -34,7 +34,7 @@ ul {
 }
 
 .hidden {
-    display: none !important;
+    display: none;
 }
 
 .navbar {
@@ -76,7 +76,7 @@ ul {
     color: #4b5563;
 }
 
-.nav-active {
+.nav-actions {
     display: flex;
     align-items: center;
     gap: 12px;
@@ -165,7 +165,7 @@ ul {
     width: 12px;
     height: 12px;
     border-radius: 9999px;
-    background-color: rgba(255, 250, 250, 0.56);
+    background-color: #fffafa90;
     cursor: pointer;
 }
 
@@ -215,6 +215,11 @@ ul {
     object-fit: contain;
 }
 
+.layanan-img:hover {
+    transform: scale(2.0);
+    transition: transform 0.5s ease-in-out;
+}
+
 .btn-detail {
     display: inline-block;
     background-color: #1e293b;
@@ -224,6 +229,9 @@ ul {
     font-weight: 500;
     font-size: 14px;
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+.btn-detail:hover {
+  background-color: #2980b9;
 }
 
 .info-section {
@@ -249,9 +257,14 @@ ul {
 
 .feature-card {
     background-color: rgba(254, 243, 199, 0.6);
-    border: 1px solid rgba(253, 230, 138, 0.6);
+    border: 1px solid rgba(242, 207, 70, 0.6);
     padding: 32px;
     border-radius: 24px;
+}
+
+.feature-card:hover {
+    background-color: rgba(253, 230, 138, 0.6);
+    transition: all 0.3s ease-in-out;
 }
 
 .feature-title {
@@ -277,6 +290,11 @@ ul {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+}
+
+.review-card:hover {
+    transform: translateY(-6px);
+    transition: all 0.5s ease-in-out;
 }
 
 .review-stars {
@@ -365,6 +383,11 @@ ul {
     font-size: 12px;
 }
 
+.social-btn:hover {
+    background-color: #f23aca;
+    transition: all 0.3s ease-in-out;
+}
+
 .footer-heading {
     font-size: 14px;
     font-weight: 600;
@@ -410,10 +433,18 @@ ul {
     gap: 8px;
 }
 
+.contact-item:hover {
+    color: #f23aca;
+}
+
 .contact-item-center {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 4px;
+}
+
+.contact-item-center:hover {
+    color: #f23aca;
 }
 
 .footer-bottom {
