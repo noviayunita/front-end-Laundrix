@@ -1,11 +1,21 @@
-const userAktif = localStorage.getItem("laundrixActiveUser") || "Pelanggan";
+const namaUser = localStorage.getItem("namaUser");
+const avatarHuruf = document.getElementById("avatar-huruf");
+const namaUserNav = document.getElementById("nama-user-nav");
+const namaUserDashboard = document.getElementById("nama-user-dashboard");
 
-document.getElementById("nama-user-nav").innerText = userAktif;
-document.getElementById("nama-user-dashboard").innerText = userAktif;
-document.getElementById("avatar-huruf").innerText = userAktif.charAt(0).toUpperCase();
+if (avatarHuruf ) {
+    avatarHuruf.InnerText = namaUser.charAt(0).toUpperCase();
+}
+if (namaUserNav) {
+    namaUserNav.innerText = namaUser;
+}
+if (namaUserDashboard) {
+    namaUserDashboard.innerText = namaUser;
+}
 
 function logoutAkun() {
-    localStorage.removeItem("laundrixActiveUser");
-    alert("Anda telah berhasil logout.");
-    window.location.href = "landingpage.html";
+    alert("Anda telah berhasil Keluar.");
+    window.location.href = "login.html";
 }
+
+muatProfilDashboard();
