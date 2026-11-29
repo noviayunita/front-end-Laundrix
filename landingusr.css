@@ -76,6 +76,12 @@ ul {
     color: #4b5563;
 }
 
+.nav-active {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
 .user-badge {
     display: flex;
     align-items: center;
