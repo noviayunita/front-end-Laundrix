@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Laundrix</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-100 text-gray-800 min-h-screen flex items-center justify-center px-6 py-12">
+
+    <div class="max-w-md w-full bg-white p-8 rounded-3xl shadow-xl border border-gray-200">
+        <div class="text-center mb-6">
+            <a href="index.html" class="inline-block mb-2">
+                <img src="logopinknon.png" alt="Laundrix Logo" class="w-12 h-12 mx-auto">
+            </a>
+            <h3 class="text-lg font-semibold text-slate-800">Sign In</h3>
+            <p class="text-xs text-gray-400">Masuk ke akun Anda untuk memantau laundry</p>
+        </div>
+
+        <form onsubmit="masukAkun(event)" class="space-y-4">
+            <div>
+                <label class="block text-xs font-medium text-slate-600 mb-1">Username</label>
+                <input type="text" id="login-username" required class="w-full px-4 py-2.5 border border-gray-300 rounded-xl text-sm focus:outline-none focus:border-pink-500" placeholder="Masukkan username">
+            </div>
+            <div>
+                <label class="block text-xs font-medium text-slate-600 mb-1">Password</label>
+                <input type="password" id="login-password" required class="w-full px-4 py-2.5 border border-gray-300 rounded-xl text-sm focus:outline-none focus:border-pink-500" placeholder="••••••••">
+            </div>
+            <button type="submit" class="w-full bg-slate-800 text-white font-bold py-3 rounded-xl text-sm hover:bg-slate-700 transition">
+                LOGIN
+            </button>
+
+            <div class="relative flex py-2 items-center">
+                <div class="flex-grow border-t border-gray-200"></div>
+                <span class="flex-shrink mx-4 text-gray-400 text-xs">atau</span>
+                <div class="flex-grow border-t border-gray-200"></div>
+            </div>
+
+            <button type="button" onclick="loginGoogle()" class="w-full border border-gray-300 py-2.5 rounded-xl text-sm font-medium flex items-center justify-center gap-3 hover:bg-gray-50 transition">
+                <img src="https://www.svgrepo.com/show/475656/google-color.svg" class="w-5 h-5" alt="Google">
+                Masuk dengan Google
+            </button>
+        </form>
+
+        <p class="text-center text-xs text-slate-600 mt-6">
+            Belum punya akun?
+            <a href="register.html" class="text-pink-600 font-semibold hover:underline">Daftar sekarang</a>
+        </p>
+    </div>
+
+    <script>
+        function masukAkun(e) {
+            e.preventDefault();
+            const username = document.getElementById("login-username").value;
+            const password = document.getElementById("login-password").value;
+
+            const dataTersimpan = JSON.parse(localStorage.getItem("laundrixUser"));
+
+            if (!dataTersimpan || dataTersimpan.username !== username || dataTersimpan.password !== password) {
+                alert("Username atau Password salah! Silakan daftar dulu jika belum punya akun.");
+                return;
+            }
+
+            localStorage.setItem("laundrixActiveUser", username);
+            window.location.href = "dashboard.html";
+        }
+
+        function loginGoogle() {
+            localStorage.setItem("laundrixActiveUser", "User_Google");
+            window.location.href = "dashboard.html";
+        }
+    </script>
+</body>
+</html>
