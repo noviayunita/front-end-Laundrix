@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Profil - Laundrix</title>
+    <link rel="stylesheet" href="Edit Profil.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <div class="top-bar">
+            <a href="Profil.html" class="btn-back" aria-label="Kembali">&#8592;</a>
+            <h1 class="page-title">Edit Profil</h1>
+        </div>
+
+        <div class="edit-layout">
+
+            <!-- Kiri: Foto & Tombol Ubah Foto -->
+            <section class="photo-area">
+                <img
+                    src="gambar-foto-profil-whatsapp-kosong-300x300.jpg"
+                    alt="Foto Profil"
+                    class="profile-pic"
+                >
+                <button type="button" class="btn-photo">Ubah Foto</button>
+            </section>
+
+            <!-- Kanan: Form Input -->
+            <section class="form-area">
+                <form class="profile-form">
+                    <div class="form-group">
+                        <label for="username">Ubah Username</label>
+                        <input type="text" id="username">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="no-hp">Nomor HP</label>
+                        <input type="tel" id="no-hp">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email">
+                    </div>
+
+                    <div class="form-actions">
+                        <a href="Profil.html" class="btn-save">Simpan</a>
+                    </div>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="edit-profil.js"></script>
+</body>
+</html>
