@@ -1,0 +1,228 @@
+/* Reset dasar agar margin dan padding bawaan browser rapi */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #111111;
+    padding-top: 85px;
+}
+
+/* --- 1. NAVBAR (TERKUNCI MATI / FIXED) --- */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 7%;
+    border-bottom: 1px solid #333333;
+}
+
+.logo-link {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-gambar {
+    height: 52px;
+    width: auto;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 50px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #111111;
+    font-size: 18px;
+    transition: color 0.2s;
+}
+
+/* Efek ubah warna teks hanya di menu navbar */
+.nav-menu a:hover {
+    color: #e91e63;
+    font-weight: bold;
+}
+
+/* --- 2. KONTEN UTAMA (LEBAR MENYESUAIKAN LAYAR) --- */
+.container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 45px 7% 100px 7%;
+}
+
+.page-title {
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 36px;
+}
+
+/* Bagian Foto & Info Akun */
+.profile-section {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    margin-bottom: 50px;
+}
+
+.profile-pic {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+}
+
+.profile-info h2 {
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.profile-info p {
+    font-size: 16px;
+    color: #333333;
+    margin-bottom: 32px;
+}
+
+/* Tombol Edit Profil */
+.btn-edit {
+    display: inline-block;
+    text-decoration: none;
+    color: #111111;
+    background-color: #ffffff;
+    border: 1.5px solid #222222;
+    border-radius: 14px;
+    padding: 12px 48px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+/* Kotak Pengaturan (Notifikasi & Akun) */
+.settings-card {
+    border: 1.5px solid #222222;
+    border-radius: 16px;
+    margin-bottom: 24px;
+    overflow: hidden;
+}
+
+.card-header {
+    padding: 13px 24px;
+    border-bottom: 1px solid #333333;
+    font-size: 15px;
+}
+
+.card-body {
+    padding: 22px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+}
+
+/* Tombol Geser Biru (Statis / Tidak Bisa Diklik) */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 54px;
+    height: 28px;
+    pointer-events: none;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #a8d5f7;
+    border: 1px solid #222222;
+    border-radius: 34px;
+}
+
+.slider:before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    right: 3px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #ffffff;
+    border: 1px solid #222222;
+    border-radius: 50%;
+}
+
+.arrow-right {
+    font-size: 22px;
+}
+
+/* =========================================================
+   PENGATURAN RESPONSIF (TABLET & HP)
+   ========================================================= */
+
+/* 1. Tampilan Tablet (Layar maksimal 950px) */
+@media (max-width: 950px) {
+    .nav-menu {
+        gap: 30px;
+    }
+
+    .container {
+        max-width: 100%;
+        padding: 35px 5% 80px 5%;
+    }
+
+    .profile-section {
+        gap: 40px;
+    }
+}
+
+/* 2. Tampilan HP / Smartphone (Layar maksimal 600px) */
+@media (max-width: 600px) {
+    body {
+        padding-top: 75px;
+    }
+
+    .navbar {
+        padding: 12px 20px;
+    }
+
+    .logo-gambar {
+        height: 44px;
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .nav-menu a {
+        font-size: 15px;
+    }
+
+    .profile-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 24px;
+    }
+
+    .page-title {
+        font-size: 32px;
+    }
+}

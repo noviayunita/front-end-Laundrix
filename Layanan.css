@@ -1,0 +1,204 @@
+/* Reset dasar agar margin dan padding bawaan browser rapi */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ================= 1. HEADER / NAVBAR ================= */
+.navbar {
+    display: flex; /* Membuat logo dan menu sejajar ke samping */
+    justify-content: space-between; /* Logo di kiri, menu di kanan */
+    align-items: center; /* Rata tengah secara vertikal */
+    padding: 15px 60px;
+    background-color: #ffffff;
+    border-bottom: 2px solid #888888;
+    
+    /* Membuat navbar tetap menempel di atas saat halaman di-scroll */
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Memastikan navbar selalu berada di lapisan paling depan */
+}
+
+.logo img {
+    height: 60px; /* Mengatur tinggi logo */
+}
+
+.menu {
+    display: flex;
+    gap: 40px; /* Jarak antar tulisan menu */
+}
+
+.menu a {
+    text-decoration: none; /* Menghilangkan garis bawah link */
+    color: #000000;
+    font-size: 18px;
+    transition: color 0.2s;
+}
+
+/* Efek saat menu disentuh kursor */
+.menu a:hover {
+    color: #e91e63;
+    font-weight: bold;
+}
+
+/* ================= 2. KONTEN UTAMA ================= */
+.konten-utama {
+    padding: 70px 60px 140px 60px;
+    min-height: 680px;
+    background: linear-gradient(
+        to bottom, 
+        #ffffff 0%, 
+        #ffffff 18%, 
+        #bfe0ff 36%, 
+        #bfe0ff 72%, 
+        #ffffff 88%, 
+        #ffffff 100%
+    );
+}
+
+.judul-halaman {
+    font-size: 42px;
+    font-weight: normal;
+    color: #000000;
+    margin-bottom: 70px;
+    line-height: 1.2;
+}
+
+.daftar-layanan {
+    display: flex; /* Menjajarkan 4 kartu ke samping */
+    justify-content: space-around; /* Membagi jarak antar kartu secara merata */
+    flex-wrap: wrap; /* Otomatis turun ke bawah jika layar kecil (HP) */
+    gap: 30px;
+}
+
+.kartu-layanan {
+    display: flex;
+    flex-direction: column; /* Gambar di atas, tombol di bawah */
+    align-items: center;
+    width: 210px;
+}
+
+.kartu-layanan img {
+    width: 220px;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    /* mix-blend-mode: multiply;  <-- Dihapus agar warna asli gambar tidak terkena biru */
+}
+
+.tombol-layanan {
+    width: 190px;
+    padding: 12px 0;
+    background-color: #273755; /* Biru tua */
+    color: #ffffff;
+    border: none;
+    border-radius: 25px; /* Membuat sudut tombol melengkung (pill) */
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.tombol-layanan:hover {
+    background-color: #1a253a; /* Warna lebih gelap saat disentuh kursor */
+}
+
+/* ================= 3. FOOTER ================= */
+.footer {
+    background-color: #0d1d3a; /* Biru dongker gelap */
+    color: #ffffff;
+    padding: 45px 60px 20px 60px;
+    font-size: 13px;
+}
+
+.footer-atas {
+    display: flex; /* Membuat 4 kolom footer sejajar ke samping */
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding-bottom: 35px;
+    border-bottom: 1px solid #2b3e63; /* Garis pemisah tipis */
+}
+
+.kolom-footer {
+    flex: 1; /* Membagi lebar kolom sama rata */
+    min-width: 200px;
+}
+
+.kolom-footer h3 {
+    color: #ffcc00; /* Judul kolom warna kuning */
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.kolom-footer p, 
+.kolom-footer li {
+    line-height: 1.7;
+    color: #e0e0e0;
+}
+
+.kolom-footer ul {
+    padding-left: 18px; /* Jarak titik bullet list */
+}
+
+/* Ikon Sosmed Bulat (IG, FB, WA) */
+.sosmed {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.sosmed span {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    height: 32px;
+    background-color: #273755;
+    border-radius: 50%; /* Membuat kotak jadi bulat sempurna */
+    font-weight: bold;
+    font-size: 11px;
+}
+
+.footer-bawah {
+    text-align: center;
+    padding-top: 20px;
+    color: #cccccc;
+    font-size: 12px;
+}
+
+/* ================= 4. TAMPILAN RESPONSIF (HP / TABLET) ================= */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+        gap: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 15px;
+    }
+
+    .konten-utama {
+        padding: 40px 20px 80px 20px;
+        min-height: auto;
+    }
+
+    .judul-halaman {
+        font-size: 30px;
+        text-align: center;
+        margin-bottom: 35px;
+    }
+
+    .footer {
+        padding: 35px 20px 20px 20px;
+    }
+}
