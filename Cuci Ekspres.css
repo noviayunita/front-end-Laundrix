@@ -1,4 +1,3 @@
-/* Reset dasar agar margin dan padding bawaan browser rapi */
 * {
     margin: 0;
     padding: 0;
@@ -12,7 +11,6 @@ body {
     padding-top: 75px; 
 }
 
-/* --- 1. NAVBAR (TERKUNCI MATI / FIXED) --- */
 .navbar {
     position: fixed;
     top: 0;
@@ -22,7 +20,7 @@ body {
     background-color: #ffffff;
     display: flex;
     justify-content: flex-end;
-    padding: 25px 7%; /* Menggunakan persen agar rata mengikuti lebar layar */
+    padding: 25px 7%;
     border-bottom: 1px solid #333333;
 }
 
@@ -43,16 +41,14 @@ body {
     font-weight: bold;
 }
 
-/* --- 2. KONTEN UTAMA (FULL WIDTH MERATA KIRI-KANAN) --- */
 .container {
-    width: 100%; /* Lebar penuh tanpa terpotong di tengah */
-    padding: 50px 7% 160px 7%; /* Jarak tepi kiri-kanan 7% agar simetris */
+    width: 100%;
+    padding: 50px 7% 160px 7%;
 }
 
-/* Baris Judul & Label Cuci Komplit */
 .top-section {
     display: flex;
-    justify-content: space-between; /* Mendorong judul ke kiri mentok & tombol ke kanan mentok */
+    justify-content: space-between;
     align-items: center;
     gap: 20px;
     margin-bottom: 60px;
@@ -76,10 +72,9 @@ body {
     text-align: center;
 }
 
-/* Grid 3 Kolom: Menyebar Merata dari Kiri ke Kanan */
 .content-grid {
     display: flex;
-    justify-content: space-between; /* Meratakan jarak antar kartu & gambar ke seluruh lebar layar */
+    justify-content: space-between; 
     align-items: center;
     gap: 30px;
     flex-wrap: wrap;
@@ -91,7 +86,6 @@ body {
     align-items: center;
 }
 
-/* Desain Kartu Paket (Warna Krem) */
 .card-paket {
     background-color: #f3d5ab;
     border: 1px solid #222222;
@@ -116,8 +110,8 @@ body {
     font-family: Georgia, serif;
     font-size: 20px;
     font-weight: bold;
-    text-align: right; /* <-- INI yang bikin harga di kanan */
-    margin: 10px; /* <-- INI jarak atas-bawah harga */
+    text-align: right;
+    margin: 10px;
 }
 
 .card-desc {
@@ -136,7 +130,6 @@ body {
     margin-top: auto;
 }
 
-/* Tombol Pesan Cokelat di Bawah Kartu */
 .btn-pesan {
     margin-top: 22px;
     background-color: #5c4028;
@@ -158,12 +151,11 @@ body {
 .image-wrapper img {
     align-self: flex-start;
     margin-top: -100px;
-    width: 300px; /* Sedikit diperbesar agar seimbang dengan ukuran kartu */
+    width: 300px;
     max-width: 100%;
     height: auto;
 }
 
-/* --- 3. FOOTER --- */
 .footer {
     background-color: #0b1c3d;
     color: #ffffff;
@@ -229,11 +221,6 @@ body {
     color: #cccccc;
 }
 
-/* =========================================================
-   PENGATURAN RESPONSIF (TABLET & HP)
-   ========================================================= */
-
-/* 1. Tampilan Tablet (Layar maksimal 950px) */
 @media (max-width: 950px) {
     body {
         padding-top: 65px;
@@ -249,7 +236,7 @@ body {
     }
 
     .content-grid {
-        justify-content: center; /* Di tablet elemen dirapatkan ke tengah agar rapi */
+        justify-content: center;
         gap: 35px;
     }
 
@@ -262,7 +249,6 @@ body {
     }
 }
 
-/* 2. Tampilan HP / Smartphone (Layar maksimal 600px) */
 @media (max-width: 600px) {
     body {
         padding-top: 75px;
