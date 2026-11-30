@@ -1,4 +1,3 @@
-/* Reset dasar agar margin dan padding bawaan browser rapi */
 * {
     margin: 0;
     padding: 0;
@@ -6,44 +5,39 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* ================= 1. HEADER / NAVBAR ================= */
 .navbar {
-    display: flex; /* Membuat logo dan menu sejajar ke samping */
-    justify-content: space-between; /* Logo di kiri, menu di kanan */
-    align-items: center; /* Rata tengah secara vertikal */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     padding: 15px 60px;
     background-color: #ffffff;
     border-bottom: 2px solid #888888;
-    
-    /* Membuat navbar tetap menempel di atas saat halaman di-scroll */
     position: sticky;
     top: 0;
-    z-index: 1000; /* Memastikan navbar selalu berada di lapisan paling depan */
+    z-index: 1000;
 }
 
 .logo img {
-    height: 60px; /* Mengatur tinggi logo */
+    height: 60px;
 }
 
 .menu {
     display: flex;
-    gap: 40px; /* Jarak antar tulisan menu */
+    gap: 40px;
 }
 
 .menu a {
-    text-decoration: none; /* Menghilangkan garis bawah link */
+    text-decoration: none;
     color: #000000;
     font-size: 18px;
     transition: color 0.2s;
 }
 
-/* Efek saat menu disentuh kursor */
 .menu a:hover {
     color: #e91e63;
     font-weight: bold;
 }
 
-/* ================= 2. KONTEN UTAMA ================= */
 .konten-utama {
     padding: 70px 60px 140px 60px;
     min-height: 680px;
@@ -67,15 +61,15 @@
 }
 
 .daftar-layanan {
-    display: flex; /* Menjajarkan 4 kartu ke samping */
-    justify-content: space-around; /* Membagi jarak antar kartu secara merata */
-    flex-wrap: wrap; /* Otomatis turun ke bawah jika layar kecil (HP) */
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
     gap: 30px;
 }
 
 .kartu-layanan {
     display: flex;
-    flex-direction: column; /* Gambar di atas, tombol di bawah */
+    flex-direction: column;
     align-items: center;
     width: 210px;
 }
@@ -85,16 +79,15 @@
     height: 200px;
     object-fit: contain;
     margin-bottom: 20px;
-    /* mix-blend-mode: multiply;  <-- Dihapus agar warna asli gambar tidak terkena biru */
 }
 
 .tombol-layanan {
     width: 190px;
     padding: 12px 0;
-    background-color: #273755; /* Biru tua */
+    background-color: #273755;
     color: #ffffff;
     border: none;
-    border-radius: 25px; /* Membuat sudut tombol melengkung (pill) */
+    border-radius: 25px;
     font-size: 15px;
     font-weight: bold;
     cursor: pointer;
@@ -102,33 +95,32 @@
 }
 
 .tombol-layanan:hover {
-    background-color: #1a253a; /* Warna lebih gelap saat disentuh kursor */
+    background-color: #1a253a;
 }
 
-/* ================= 3. FOOTER ================= */
 .footer {
-    background-color: #0d1d3a; /* Biru dongker gelap */
+    background-color: #0d1d3a;
     color: #ffffff;
     padding: 45px 60px 20px 60px;
     font-size: 13px;
 }
 
 .footer-atas {
-    display: flex; /* Membuat 4 kolom footer sejajar ke samping */
+    display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 30px;
     padding-bottom: 35px;
-    border-bottom: 1px solid #2b3e63; /* Garis pemisah tipis */
+    border-bottom: 1px solid #2b3e63;
 }
 
 .kolom-footer {
-    flex: 1; /* Membagi lebar kolom sama rata */
+    flex: 1;
     min-width: 200px;
 }
 
 .kolom-footer h3 {
-    color: #ffcc00; /* Judul kolom warna kuning */
+    color: #ffcc00;
     font-size: 14px;
     margin-bottom: 15px;
 }
@@ -140,10 +132,9 @@
 }
 
 .kolom-footer ul {
-    padding-left: 18px; /* Jarak titik bullet list */
+    padding-left: 18px;
 }
 
-/* Ikon Sosmed Bulat (IG, FB, WA) */
 .sosmed {
     display: flex;
     gap: 10px;
@@ -157,7 +148,7 @@
     width: 32px;
     height: 32px;
     background-color: #273755;
-    border-radius: 50%; /* Membuat kotak jadi bulat sempurna */
+    border-radius: 50%;
     font-weight: bold;
     font-size: 11px;
 }
@@ -169,7 +160,6 @@
     font-size: 12px;
 }
 
-/* ================= 4. TAMPILAN RESPONSIF (HP / TABLET) ================= */
 @media (max-width: 768px) {
     .navbar {
         flex-direction: column;
