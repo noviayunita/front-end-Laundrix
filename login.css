@@ -108,6 +108,10 @@ input, button {
     cursor: pointer;
 }
 
+.btn-login-submit:hover {
+    background-color: #93c5fd;
+}
+
 .divider-row {
     display: flex;
     align-items: center;

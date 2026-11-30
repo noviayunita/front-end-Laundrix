@@ -109,6 +109,10 @@ input, button {
     margin-top: 8px;
 }
 
+.btn-submit:hover {
+    background-color: #93c5fd;
+}
+
 .auth-footer {
     text-align: center;
     font-size: 12px;
