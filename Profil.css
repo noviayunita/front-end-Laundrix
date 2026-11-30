@@ -1,4 +1,3 @@
-/* Reset dasar agar margin dan padding bawaan browser rapi */
 * {
     margin: 0;
     padding: 0;
@@ -12,7 +11,6 @@ body {
     padding-top: 85px;
 }
 
-/* --- 1. NAVBAR (TERKUNCI MATI / FIXED) --- */
 .navbar {
     position: fixed;
     top: 0;
@@ -50,13 +48,11 @@ body {
     transition: color 0.2s;
 }
 
-/* Efek ubah warna teks hanya di menu navbar */
 .nav-menu a:hover {
     color: #e91e63;
     font-weight: bold;
 }
 
-/* --- 2. KONTEN UTAMA (LEBAR MENYESUAIKAN LAYAR) --- */
 .container {
     width: 100%;
     max-width: 1140px;
@@ -70,7 +66,6 @@ body {
     margin-bottom: 36px;
 }
 
-/* Bagian Foto & Info Akun */
 .profile-section {
     display: flex;
     align-items: center;
@@ -96,7 +91,6 @@ body {
     margin-bottom: 32px;
 }
 
-/* Tombol Edit Profil */
 .btn-edit {
     display: inline-block;
     text-decoration: none;
@@ -109,7 +103,6 @@ body {
     cursor: pointer;
 }
 
-/* Kotak Pengaturan (Notifikasi & Akun) */
 .settings-card {
     border: 1.5px solid #222222;
     border-radius: 16px;
@@ -131,7 +124,6 @@ body {
     font-size: 16px;
 }
 
-/* Tombol Geser Biru (Statis / Tidak Bisa Diklik) */
 .switch {
     position: relative;
     display: inline-block;
@@ -174,11 +166,6 @@ body {
     font-size: 22px;
 }
 
-/* =========================================================
-   PENGATURAN RESPONSIF (TABLET & HP)
-   ========================================================= */
-
-/* 1. Tampilan Tablet (Layar maksimal 950px) */
 @media (max-width: 950px) {
     .nav-menu {
         gap: 30px;
@@ -194,7 +181,6 @@ body {
     }
 }
 
-/* 2. Tampilan HP / Smartphone (Layar maksimal 600px) */
 @media (max-width: 600px) {
     body {
         padding-top: 75px;
